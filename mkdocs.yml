@@ -1,1 +1,3 @@
-site_name: My Docs
+site_name: Docs Ops Lab
+theme: 
+  name: material
